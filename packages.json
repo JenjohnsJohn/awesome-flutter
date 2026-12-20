@@ -1,0 +1,50 @@
+[
+  {
+    "name": "flutter_bloc",
+    "category": "flutter",
+    "registry": "pub",
+    "source": "https://pub.dev/packages/flutter_bloc",
+    "usage": "Model explicit checkout events and states",
+    "install": "flutter pub add flutter_bloc"
+  },
+  {
+    "name": "flutter_riverpod",
+    "category": "flutter",
+    "registry": "pub",
+    "source": "https://pub.dev/packages/flutter_riverpod",
+    "usage": "Scope dependencies and replace them in tests",
+    "install": "flutter pub add flutter_riverpod"
+  },
+  {
+    "name": "go_router",
+    "category": "flutter",
+    "registry": "pub",
+    "source": "https://pub.dev/packages/go_router",
+    "usage": "Map deep links to declarative routes",
+    "install": "flutter pub add go_router"
+  },
+  {
+    "name": "dio",
+    "category": "flutter",
+    "registry": "pub",
+    "source": "https://pub.dev/packages/dio",
+    "usage": "Cancel stale requests and intercept responses",
+    "install": "flutter pub add dio"
+  },
+  {
+    "name": "drift",
+    "category": "flutter",
+    "registry": "pub",
+    "source": "https://pub.dev/packages/drift",
+    "usage": "Observe typed SQLite queries",
+    "install": "flutter pub add drift"
+  },
+  {
+    "name": "mocktail",
+    "category": "flutter",
+    "registry": "pub",
+    "source": "https://pub.dev/packages/mocktail",
+    "usage": "Stub an external service",
+    "install": "flutter pub add mocktail"
+  }
+]
